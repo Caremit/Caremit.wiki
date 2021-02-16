@@ -21,6 +21,7 @@ it turns out that this `plot_wfdb` function uses an internal function to extract
 ```
 We even have detailed documentation about everything by looking into `wfdb.plot.plot.plot_items`
 
+`ylabel` contains the names of the signals, `record_name` is used as title and just contains the filename, all others are best described in the documentation:
 ```
     signal : 1d or 2d numpy array, optional
         The uniformly sampled signal to be plotted. If signal.ndim is 1, it is
@@ -47,12 +48,9 @@ We even have detailed documentation about everything by looking into `wfdb.plot.
         The sampling frequency of the signals and/or annotations. Used to
         calculate time intervals if `time_units` is not 'samples'. Also
         required for plotting ECG grids.
-    time_units : str, optional
-        The x axis unit. Allowed options are: 'samples', 'seconds', 'minutes',
-        and 'hours'.
-    sig_name : list, optional
-        A list of strings specifying the signal names. Used with `sig_units`
-        to form y labels, if `ylabel` is not set.
+    ylabel : list, optional
+        A list of strings specifying the final y labels. If this option is
+        present, `sig_name` and `sig_units` will not be used for labels.
     sig_units : list, optional
         A list of strings specifying the units of each signal channel. Used
         with `sig_name` to form y labels, if `ylabel` is not set. This
