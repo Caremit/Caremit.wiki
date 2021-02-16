@@ -14,7 +14,7 @@ wfdb.plot_wfdb(record=record, annotation=annotation,
                time_units='seconds')
 ```
 
-it turns out that this `plot_wfdb` function uses an internal function to extract just everything needed, and then passes those to the more basic `wfdb.plot.plot.plot_signals()`.
+it turns out that this [`plot_wfdb`](https://github.com/MIT-LCP/wfdb-python/blob/8269d411513d41370931d62abaf8bbc56053cc2a/wfdb/plot/plot.py#L632-L642) function uses an internal function to extract just everything needed, and then passes those to the more basic `wfdb.plot.plot.plot_signals()`.
 
 ```python
 (signal, ann_samp, ann_sym, fs, ylabel, record_name, sig_units) = wfdb.plot.plot.get_wfdb_plot_items(record, annotation, True)
